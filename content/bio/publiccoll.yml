@@ -1,11 +1,7 @@
 it:
   collection:
     - year: 2026
-      text: Bibliothèque de la Maison Européenne de la Photographie (MEP) - Parigi
-    - year: 2026
-      text: Biblioteca del MAXXI - Museo nazionale delle arti del XXI secolo - Roma
-    - year: 2026
-      text: Tate Library - London
+      text: HOME - Tate Library -Londra
     - year: 2023
       text: 3 autoritratti Museo Archivio della Grafica e del Manifesto di Civitanova
         Alta - Marche
@@ -39,6 +35,9 @@ it:
         CH - Lugano
 en:
   collection:
+    - year: 2023
+      text: 3 autoritratti Museo Archivio della Grafica e del Manifesto di Civitanova
+        Alta - Marche
     - year: 2021
       text: 30 ritratti da Lo sguardo del Poeta, Gallerie Mazzoli Modena - I
     - year: 2019
@@ -55,7 +54,7 @@ en:
         Varese -I"
     - year: 2015
       text: Donata Pizzi Collection - I -
-        [donatapizzi.it](https://www.donatapizzi.it/dp/)
+        [collezionedonatapizzi.com](https://www.collezionedonatapizzi.com/)[](https://www.donatapizzi.it/dp/)
     - year: 2003
       text: Albume Progetto -Cuneo- I- by Stefano Venezia
     - year: 1995
@@ -67,3 +66,5 @@ en:
     - year: 1991
       text: Fondation Auer pour la Photographie - CH -Hermance Galleria del Gottardo -
         CH - Lugano
+    - year: 2026
+      text: HOME - Tate Library -London
